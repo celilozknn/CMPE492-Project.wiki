@@ -1,5 +1,11 @@
 # Stablecoin Flow Analysis – Wiki
 
+<img src="https://github.com/user-attachments/assets/a08c0b3a-589d-4e6a-a428-55a3c9168847" 
+     alt="stablecoins" 
+     width="400" 
+     style="display:block; margin-left:auto; margin-right:auto;" />
+
+
 ## Project Scope
 
 This project analyzes stablecoin transaction flows across major blockchain networks.  
