@@ -50,7 +50,7 @@ In addition to engineering implementation, the project explores:
 
 ## Meeting Notes
 
-- 2026-02-14 First meeting to discuss the project details and its extent. [# Meeting notes 1 - (Will be impleemented)]()
+- You can find all meeting notes under `docs/meetings` under the project code files.
 
 ---
 
