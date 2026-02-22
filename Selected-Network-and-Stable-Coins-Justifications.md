@@ -24,3 +24,23 @@ The selected stablecoins are:
 USDT and USDC dominate global stablecoin volume. DAI introduces a decentralized issuance model, and XAUT provides exposure to commodity-backed stable assets. EUR- or TRY-pegged stablecoins were not included due to significantly lower market dominance and cross-chain activity on the selected networks.
 
 This configuration balances analytical relevance, diversity, and implementation practicality within the defined project scope.
+
+### Market Size Context (Approximate)
+
+Global Stablecoin Market (Total): ≈ $150–170B
+
+#### By Stablecoin (approx.):
+
+- USDT: ≈ $100–110B (largest by supply and transfer volume)
+- USDC: ≈ $30–40B
+- DAI: ≈ $4–6B
+- XAUT: < $1B (commodity-backed niche asset)
+
+USDT and USDC together account for the overwhelming majority of global stablecoin liquidity.
+
+#### Stablecoin Distribution by Network (approx. share of total supply)
+
+- Ethereum: ~45–55% (primary issuance and DeFi hub)
+- Tron: ~30–40% (mainly USDT transfer volume)
+- Arbitrum / Optimism / Polygon / Avalanche: individually low single-digit %, but significant within the EVM ecosystem
+Other chains: marginal share relative to the above
